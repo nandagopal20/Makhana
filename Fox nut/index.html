@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SR Merchant House | Premium Indian Fox Nut (Makhana) Export Catalog</title>
+  <meta name="description" content="Discover premium export-grade Indian Fox Nut (Makhana) by SR Merchant House. Direct farmer sourcing from Mithila, Bihar, and GI-certified quality.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Print/Download PDF Button -->
+  <button onclick="window.print()" class="btn" style="position: fixed; bottom: 30px; right: 30px; z-index: 999; border-radius: 50px; display: flex; align-items: center; gap: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.2);">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
+      <polyline points="6 9 6 2 18 2 18 9"></polyline>
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+      <rect x="6" y="14" width="12" height="8"></rect>
+    </svg>
+    <span>Export PDF</span>
+  </button>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        SR <span>Merchant House</span>
+      </a>
+      
+      <nav class="nav-links" id="navLinks">
+        <div class="nav-item"><a href="#home">Home</a></div>
+        <div class="nav-item"><a href="#about">Our Story</a></div>
+        <div class="nav-item"><a href="#nutrition">Nutrition</a></div>
+        <div class="nav-item"><a href="#products">Products</a></div>
+        <div class="nav-item"><a href="#packaging">Logistics</a></div>
+        <div class="nav-item"><a href="#certifications">Certifications</a></div>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Light/Dark Mode">
+          <svg viewBox="0 0 24 24" id="themeIcon">
+            <!-- Sun / Moon Path dynamically controlled by JS or default Sun SVG -->
+            <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/>
+          </svg>
+        </button>
+        
+        <!-- Mobile Menu Button -->
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Cover Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-tag">Premium Superfood Export</span>
+          <h1 class="hero-title">Pristine Indian <span>Fox Nuts</span></h1>
+          <p class="hero-description">
+            Directly from the wetland sanctuaries of Mithila, Bihar. Sourced ethically, graded meticulously, and packed with nutrients. Discover the superfood taking the global wellness market by storm.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn">Explore Range</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="makhana_bowl.png" alt="Bowl of premium roasted Makhana fox nuts">
+          <div class="hero-badge">
+            <span class="hero-badge-title">Origin Certified</span>
+            <span class="hero-badge-text">Mithila, Bihar, India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Sourcing Section -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="makhana_harvest.png" alt="Lotus wetland harvesting in Bihar, India">
+          <div class="about-caption">
+            <div class="about-caption-title">Traditional Wetland Harvesting</div>
+            <div class="about-caption-subtitle">Euryale ferox cultivation in natural freshwater ponds.</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-subtitle">Sourcing &amp; Heritage</div>
+          <h2 class="about-title">The Value Chain of Bihar's White Gold</h2>
+          <p>
+            Makhana (Fox Nut) production is a highly specialized agricultural ecosystem centered in the historical Mithila region of Bihar, India, which contributes over 90% of the world's supply. Relying on pristine wetland ponds, the cultivation process is entirely natural and eco-friendly.
+          </p>
+          <div class="about-highlight">
+            Mature seeds settle at the bottom of deep ponds and must be manually collected by highly skilled traditional divers, making it one of the most labor-intensive harvest systems in the world.
+          </div>
+          <p>
+            At <strong>SR Merchant House</strong>, we bridge the gap between primary cultivators and international standards. By partnering directly with Farmer Producer Organizations (FPOs), we eliminate intermediaries, ensure fair-trade compensation, and guarantee full traceability from seed to snack.
+          </p>
+          
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">90%+</div>
+              <div class="stat-label">Global Production Base</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">GI Tag</div>
+              <div class="stat-label">Mithila Geographical Registry</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Traceable Sourcing</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">Fair</div>
+              <div class="stat-label">Trade Principles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nutritional Profile & Health Benefits (Tabs) -->
+  <section class="section" id="nutrition">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Science &amp; Wellness</span>
+        <h2 class="section-title">Nutritional Excellence</h2>
+      </div>
+
+      <div class="tabs-wrapper">
+        <div class="tabs-nav">
+          <button class="tab-btn active" data-tab="nutrients">Nutritional Values</button>
+          <button class="tab-btn" data-tab="benefits">Health Benefits</button>
+          <button class="tab-btn" data-tab="popcorn">Popcorn vs Makhana</button>
+        </div>
+
+        <!-- Tab 1: Nutritional Values -->
+        <div class="tab-content active" id="nutrients">
+          <div class="nutrition-grid">
+            <div class="nutrition-intro">
+              <h3 class="category-title">Macro &amp; Micronutrient Density</h3>
+              <p style="margin-bottom: 20px;">
+                Makhana is celebrated as a functional superfood due to its unique high-protein, low-fat composition. It provides clean, plant-based energy with almost zero cholesterol, making it ideal for cardiovascular health, diet formulations, and modern snacking.
+              </p>
+              <p>
+                A 100g serving contains rich amounts of essential minerals like magnesium, which helps relax blood vessels, and calcium, supporting bone structure.
+              </p>
+            </div>
+            <div class="nutrition-cards">
+              <div class="n-card">
+                <div class="n-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                </div>
+                <h4 class="n-title">High Protein (9-10%)</h4>
+                <p class="n-desc">Provides essential amino acids for cellular repair and muscle recovery.</p>
+              </div>
+              <div class="n-card">
+                <div class="n-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.4z"/></svg>
+                </div>
+                <h4 class="n-title">Gluten-Free &amp; Vegan</h4>
+                <p class="n-desc">Perfectly accommodates plant-based, clean-eating, and celiac dietary patterns.</p>
+              </div>
+              <div class="n-card">
+                <div class="n-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+                </div>
+                <h4 class="n-title">Essential Minerals</h4>
+                <p class="n-desc">Rich in Calcium (160mg), Potassium (350mg), and Magnesium (210mg).</p>
+              </div>
+              <div class="n-card">
+                <div class="n-icon">
+                  <svg viewBox="0 0 24 24"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7zm2.85 11.1l-.85.6V16h-4v-2.3l-.85-.6C7.8 12.16 7 10.63 7 9c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.63-.8 3.16-2.15 4.1z"/></svg>
+                </div>
+                <h4 class="n-title">Low Fat (<0.5g)</h4>
+                <p class="n-desc">An outstanding alternative to oil-fried, high-calorie packaged chips.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Health Benefits -->
+        <div class="tab-content" id="benefits">
+          <div class="benefits-grid">
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.5 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </div>
+              <h4 class="benefit-title">Heart Health</h4>
+              <p class="benefit-desc">Low sodium and high magnesium content regulate blood pressure and promote cardiovascular health.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <h4 class="benefit-title">Sugar Regulation</h4>
+              <p class="benefit-desc">Low Glycemic Index (GI) helps manage insulin spikes, making it an ideal snack for diabetics.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 6c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 10c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0-4c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/></svg>
+              </div>
+              <h4 class="benefit-title">Weight Control</h4>
+              <p class="benefit-desc">High dietary fiber keeps you full for longer, helping reduce calorie consumption and cravings.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24"><path d="M20.35 11.2c-.1-.2-.3-.3-.6-.3h-2.1c-.5 0-.9-.4-.9-.9V8c0-.3-.1-.5-.3-.6L12.7.3c-.4-.4-1-.4-1.4 0L7.6 7.4c-.2.2-.3.4-.3.6v2c0 .5-.4.9-.9.9H4.3c-.3 0-.5.1-.6.3l-3.4 5c-.3.4-.3.9 0 1.3l3.4 5c.1.2.3.3.6.3h15.4c.3 0 .5-.1.6-.3l3.4-5c.3-.4.3-.9 0-1.3l-3.4-5z"/></svg>
+              </div>
+              <h4 class="benefit-title">Digestive Health</h4>
+              <p class="benefit-desc">Light to digest, high fiber relieves constipation, and anti-inflammatory properties soothe the gut.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Popcorn vs Makhana -->
+        <div class="tab-content" id="popcorn">
+          <div class="comparison-table-wrapper">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>SR Premium Makhana</th>
+                  <th>Packaged Popcorn</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Processing Level</strong></td>
+                  <td>Minimal (Traditional dry roasting &amp; popping)</td>
+                  <td>High (Often machine-processed with additives)</td>
+                </tr>
+                <tr>
+                  <td><strong>Oil &amp; Fat Addition</strong></td>
+                  <td>Zero required to taste crunchy and delicious</td>
+                  <td>Heavy butter, trans fats, and hydrogenated oils</td>
+                </tr>
+                <tr>
+                  <td><strong>Digestive Quality</strong></td>
+                  <td>Extremely light, easy on stomach, anti-bloating</td>
+                  <td>Often contains hard kernels, heavy shell fiber (bloats)</td>
+                </tr>
+                <tr>
+                  <td><strong>Additives &amp; Preservatives</strong></td>
+                  <td>100% natural, clean-label, preservative-free</td>
+                  <td>Synthetic colors, artificial flavors, chemical salts</td>
+                </tr>
+                <tr>
+                  <td><strong>Dietary Acceptance</strong></td>
+                  <td>Accepted during religious fasting, vegan, gluten-free</td>
+                  <td>Not suitable for fasting or specific clean diets</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Grid -->
+  <section class="section section-alt" id="products">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Our Portfolio</span>
+        <h2 class="section-title">Product Catalog</h2>
+      </div>
+
+      <div class="products-wrapper">
+        <h3 class="category-title">Raw &amp; Graded Makhana</h3>
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <div class="product-graphic graphic-bg-raw">
+                <span class="graphic-badge">5-Star Export</span>
+                <span class="graphic-icon">⚪</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h4 class="product-title">Premium Bold (Grade A)</h4>
+              <div class="product-specs">
+                <span class="product-spec-item">Size: 6mm+</span>
+                <span class="product-spec-item">Moisture: &lt;5%</span>
+              </div>
+              <p class="product-desc">
+                Fully puffed, large round white kernels with minimal peel fragments. Best suited for high-end international packaging and luxury retail.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">Export Grade</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <div class="product-graphic graphic-bg-raw">
+                <span class="graphic-badge">Standard</span>
+                <span class="graphic-icon">🔘</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h4 class="product-title">Classic Medium (Grade B)</h4>
+              <div class="product-specs">
+                <span class="product-spec-item">Size: 4–5 mm</span>
+                <span class="product-spec-item">Moisture: &lt;6%</span>
+              </div>
+              <p class="product-desc">
+                Uniformly puffed medium-sized seeds. Extremely popular in bulk distribution, spice roasting, and healthy snack blending.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">Standard Grade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="category-title">Custom Flavor Options Available</h3>
+        <div class="products-grid">
+          <!-- Peri-Peri -->
+          <div class="product-card">
+            <div class="product-image">
+              <div class="product-graphic graphic-bg-peri">
+                <span class="graphic-badge">Savory Spice</span>
+                <span class="graphic-icon">🌶️</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h4 class="product-title">Peri-Peri</h4>
+              <div class="product-specs">
+                <span class="product-spec-item">Roasted</span>
+                <span class="product-spec-item">Spicy</span>
+              </div>
+              <p class="product-desc">
+                Gently roasted and coated in a bold, savory blend of African bird's eye chili, citrus peel, and aromatic garlic.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">Custom Flavor</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Masala -->
+          <div class="product-card">
+            <div class="product-image">
+              <div class="product-graphic graphic-bg-tomato">
+                <span class="graphic-badge">Indian Classic</span>
+                <span class="graphic-icon">🧂</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h4 class="product-title">Masala</h4>
+              <div class="product-specs">
+                <span class="product-spec-item">Roasted</span>
+                <span class="product-spec-item">Savory Tang</span>
+              </div>
+              <p class="product-desc">
+                Coated in a rich and aromatic blend of traditional Indian spices, black salt, and tangy dry mango powder.
+              </p>
+              <div class="product-footer">
+                <span class="product-price">Custom Flavor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packaging & Logistics Section -->
+  <section class="section" id="packaging">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Supply Chain &amp; Logistics</span>
+        <h2 class="section-title">Packaging &amp; Shipping</h2>
+      </div>
+
+      <div class="logistics-grid">
+        <div class="logistics-accordion">
+          <!-- Accordion 1 -->
+          <div class="accordion-item active">
+            <div class="accordion-header">
+              <span>Bulk Cargo Packaging</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="accordion-content">
+              We package raw and graded makhana in food-grade, moisture-proof multi-layered bulk bags (5kg to 10kg). For extended transit times, we use nitrogen flushing or vacuum packaging to completely prevent oxidation and preserve crispness.
+            </div>
+          </div>
+
+          <!-- Accordion 2 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>Shelf Life &amp; Storage Care</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="accordion-content">
+              Standard shelf life ranges from 4 to 6 months when preserved and stored correctly under recommended conditions.
+            </div>
+          </div>
+
+          <!-- Accordion 3 -->
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>White Labeling Services</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="accordion-content">
+              We offer complete white-label packaging solutions, enabling businesses to market premium Makhana products under their own brand with customized packaging and branding support.
+            </div>
+          </div>
+        </div>
+
+        <div class="logistics-info-card">
+          <h3 class="logistics-info-title">Global Shipping Standards</h3>
+          
+          <div class="logistics-info-item">
+            <div class="logistics-info-icon">
+              <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm12 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm0-5.5h-3V9h3v4z"/></svg>
+            </div>
+            <div>
+              <h4 class="logistics-info-text-title">Container Load Metrics</h4>
+              <p class="logistics-info-text-desc">Because makhana is extremely lightweight but high in volume, a standard 20ft container accommodates approximately 1.5 to 2.2 Metric Tons, while a 40ft High Cube container loads up to 4.5 Metric Tons.</p>
+            </div>
+          </div>
+
+          <div class="logistics-info-item">
+            <div class="logistics-info-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            </div>
+            <div>
+              <h4 class="logistics-info-text-title">Customs Clearance Support</h4>
+              <p class="logistics-info-text-desc">We generate and supply comprehensive documentation including Certificate of Origin, Phytosanitary Certificate, Fumigation compliance reports, and full trace bills for hassle-free custom entries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section section-alt" id="certifications">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Compliance &amp; Quality</span>
+        <h2 class="section-title">International Certifications</h2>
+      </div>
+
+      <div class="certifications-grid">
+        <div class="cert-card">
+          <div class="cert-badge">GI</div>
+          <h4 class="cert-title">GI-Tag Sourced</h4>
+          <p class="cert-desc">Legally certified Mithila Makhana, validating authentic regional origin, traditional harvesting methods, and superior quality.</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge">ISO</div>
+          <h4 class="cert-title">ISO 22000</h4>
+          <p class="cert-desc">Compliant with ISO 22000 food safety management standards across drying, grading, sorting, and packaging facilities.</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge">FT</div>
+          <h4 class="cert-title">Fair Trade Sourced</h4>
+          <p class="cert-desc">Adheres to equitable pricing, safe working environments, and fair-wage distribution among divers and farming groups.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-brand-title">SR <span>Merchant House</span></h3>
+          <p class="footer-brand-desc">Exporters of premium origin-certified Indian Makhana to the Americas, Europe, UAE, and APAC regions.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="#products">Premium Bold 6mm+</a></li>
+            <li><a href="#products">Standard Medium</a></li>
+            <li><a href="#products">Custom Flavor Options</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Sourcing</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Mithila Wetlands</a></li>
+            <li><a href="#about">Traditional Harvesting</a></li>
+            <li><a href="#certifications">GI Certification</a></li>
+            <li><a href="#certifications">Fair Trade Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#nutrition">Nutritional Profile</a></li>
+            <li><a href="#nutrition">Popcorn Analysis</a></li>
+            <li><a href="#packaging">Packaging Standard</a></li>
+            <li><a href="#" onclick="window.print(); return false;">Export Print catalog</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Us Section -->
+      <div class="footer-contact">
+        <div>
+          <h4 class="footer-col-title" style="margin-bottom: 12px; color: #fff;">Contact Us</h4>
+          <p style="color: #fff; font-weight: 600; font-size: 1.05rem; margin-bottom: 4px;">DEVFULETRA</p>
+          <p style="color: var(--primary-color); font-weight: 500; font-size: 0.95rem;">Phone: +91 7259600532</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title" style="margin-bottom: 12px; color: #fff;">Office Address</h4>
+          <p style="line-height: 1.6; color: #a6a095; font-size: 0.95rem;">
+            1st Floor, No. 668, 20th Cross Road,<br>
+            2nd Block, Rajajinagar,<br>
+            Bengaluru, Karnataka – 560010
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 SR Merchant House. All Rights Reserved.</p>
+        <p>Patna, Bihar, India | Sourced Ethically, Graded Premium</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Theme Toggle Functionality
+    const themeToggle = document.getElementById('themeToggle');
+    const htmlElement = document.documentElement;
+    
+    // Check local storage or system preference
+    const savedTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    htmlElement.setAttribute('data-theme', savedTheme);
+    
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = htmlElement.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      htmlElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+    });
+
+    // Mobile Navigation Drawer Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu when clicking link
+    document.querySelectorAll('.nav-item a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // Nutrition & Benefits Section Interactive Tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Deactivate all buttons
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        // Activate current button
+        btn.classList.add('active');
+        
+        // Hide all tab content panes
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        // Show target tab pane
+        const targetTab = btn.getAttribute('data-tab');
+        document.getElementById(targetTab).classList.add('active');
+      });
+    });
+
+    // Packaging & Logistics Accordion
+    document.querySelectorAll('.accordion-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const item = header.parentElement;
+        const isActive = item.classList.contains('active');
+        
+        // Collapse all accordion items
+        document.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('active'));
+        
+        // If it wasn't active, expand it
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+  </script>
+</body>
+</html>
